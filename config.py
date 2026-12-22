@@ -48,8 +48,7 @@ EXEMPT_ADMINISTRATORS = False
 STAFF_ROLE_IDS = []
 
 # People who must NEVER be pinged (besides everyone with a staff role).
-# 1387474956375425176 is already included, as requested in the rules.
-PROTECTED_USER_IDS = [1387474956375425176]
+PROTECTED_USER_IDS = []
 
 # Also count replying to a staff member with the reply "ping" turned on?
 COUNT_REPLY_PINGS = True
