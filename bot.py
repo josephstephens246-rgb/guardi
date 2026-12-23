@@ -142,7 +142,8 @@ def _max_consonant_run(word: str) -> int:
             run = 0
     return best
 
-
+if any (word in message.lower() for word in WHITELIST):     return 0.0
+    
 KEYBOARD_ROWS = ("qwertyuiop", "asdfghjkl", "zxcvbnm", "1234567890")
 # Real English words that look "vowel-poor" and would otherwise be flagged.
 GIBBERISH_WHITELIST = {
