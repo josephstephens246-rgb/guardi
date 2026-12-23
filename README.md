@@ -1,2 +1,0 @@
-# guardi
-bot
